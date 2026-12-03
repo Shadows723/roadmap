@@ -1,0 +1,108 @@
+:root {
+  --silver: #f7f3e8;
+  --surface: #ffffff;
+  --stone-brown: #7a624f;
+  --mauve-bark: #8c5d50;
+  --mauve-bark-2: #526b63;
+  --espresso: #692720;
+  --ink: #20201e;
+  --line: #8e8174;
+}
+
+h1 {
+  font-family: "Courier New", Courier, monospace;
+  color: var(--espresso);
+}
+
+h2 {
+  font-family: "Courier New", Courier, monospace;
+  color: var(--mauve-bark);
+}
+
+p {
+  font-family: "Courier New", Courier, monospace;
+  color: var(--ink);
+}
+
+label {
+  font-family: "Courier New", Courier, monospace;
+  color: var(--mauve-bark-2);
+}
+
+li {
+  font-family: "Courier New", Courier, monospace;
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--silver);
+  color: var(--ink);
+  font-family: "Courier New", Courier, monospace;
+}
+
+a {
+  color: var(--espresso);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--mauve-bark-2);
+}
+
+fieldset {
+  border: 1px solid var(--line);
+  background-color: var(--surface);
+}
+
+legend,
+caption,
+th {
+  color: var(--mauve-bark-2);
+}
+
+td {
+  color: var(--ink);
+}
+
+table {
+  border-collapse: collapse;
+  background-color: var(--surface);
+}
+
+th,
+td {
+  border: 1px solid var(--line);
+  padding: 0.5rem 0.75rem;
+}
+
+input,
+textarea,
+select,
+button {
+  border: 1px solid var(--stone-brown);
+  background-color: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+button {
+  background-color: var(--espresso);
+  color: #fffaf2;
+  cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+  background-color: var(--mauve-bark-2);
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--mauve-bark);
+  outline-offset: 2px;
+}
