@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home</title>
+    <!-- <link rel="stylesheet" href="/styles.css" /> -->
+  </head>
+  <body>
+    <span>
+      <section>
+        <header>
+          <h1>Acme Support</h1>
+        </header>
+      </section>
+      <nav>
+        <p><a href="/index.html">Home</a></p>
+        <p><a href="/about.html">Help</a></p>
+        <p><a href="/contact-form.html">Contact</a></p>
+      </nav>
+    </span>
+    <main>
+      <section>
+        <span>
+          <h1>Contact us</h1>
+          <p>Send us a message and we will get back to you.</p>
+        </span>
+      </section>
+
+      <section>
+        <span>
+          <form action="/contact" method="post">
+            <p>
+              <label for="name">Full Name</label>
+              <input id="name" type="text" />
+            </p>
+
+            <p>
+              <label for="email">Email</label>
+              <input id="email" type="email" />
+            </p>
+
+            <fieldset>
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="account">Account Info</option>
+                <option value="pricing">Pricing</option>
+                <option value="refund">Refunds</option>
+              </select>
+            </fieldset>
+
+            <p>
+              <label for="message">Message</label>
+              <input id="message" type="text" />
+            </p>
+
+            <fieldset>
+              <legend>How did you hear about us?</legend>
+              <label for="search">Search</label>
+              <input id="search" type="radio" />
+              <label for="friend">Friend</label>
+              <input id="friend" type="radio" />
+              <label for="social">Social Media</label>
+              <input id="social" type="radio" />
+            </fieldset>
+
+            <p>
+              <label for="ads">Send me Product Updates</label>
+              <input id="ads" type="checkbox" />
+            </p>
+            <p>
+              <button type="submit">Send Message</button>
+            </p>
+          </form>
+        </span>
+      </section>
+    </main>
+  </body>
+</html>
