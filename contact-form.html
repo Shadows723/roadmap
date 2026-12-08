@@ -29,15 +29,15 @@
 
       <section>
         <span>
-          <form action="/contact" method="post">
+          <form action="https://httpbin.org/post" method="post">
             <p>
               <label for="name">Full Name</label>
-              <input id="name" type="text" />
+              <input id="name" name="name" type="text" />
             </p>
 
             <p>
               <label for="email">Email</label>
-              <input id="email" type="email" />
+              <input id="email" name="email" type="email" />
             </p>
 
             <fieldset>
@@ -51,22 +51,22 @@
 
             <p>
               <label for="message">Message</label>
-              <input id="message" type="text" />
+              <input id="message" name="message" type="text" />
             </p>
 
             <fieldset>
               <legend>How did you hear about us?</legend>
               <label for="search">Search</label>
-              <input id="search" type="radio" />
+              <input id="search" name="search" type="radio" />
               <label for="friend">Friend</label>
-              <input id="friend" type="radio" />
+              <input id="friend" name="friend" type="radio" />
               <label for="social">Social Media</label>
-              <input id="social" type="radio" />
+              <input id="social" name="social" type="radio" />
             </fieldset>
 
             <p>
               <label for="ads">Send me Product Updates</label>
-              <input id="ads" type="checkbox" />
+              <input id="ads" name="ads" type="checkbox" />
             </p>
             <p>
               <button type="submit">Send Message</button>
